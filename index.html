@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="A multimedia adaptation of Annie Ryan's Capital News Service reporting on sports betting and harassment of college athletes, with NCAA survey data, photographs and video.">
+        <title>Final Project News Agency | Sports Betting and College Athletes</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body id="home">
+        <a class="skip-link" href="#story">Skip to story</a>
+
+        <header class="site-header">
+            <nav class="nav-inner" aria-label="Main navigation">
+                <a class="site-name" href="#home">Final Project News Agency</a>
+                <div class="nav-links">
+                    <a href="#story">Story</a>
+                    <a href="#survey">Graphic</a>
+                    <a href="https://cnsmaryland.org/2026/09/10/as-sports-betting-is-normalized-college-players-have-become-targets-of-aggrieved-bettors/">CNS original</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <article aria-labelledby="headline">
+                <header class="story-header wide">
+                    <p class="eyebrow">College sports</p>
+                    <h1 id="headline">As sports betting is normalized, college players have become targets of aggrieved bettors</h1>
+                    <p class="byline">Original reporting by <a href="https://cnsmaryland.org/2026/09/10/as-sports-betting-is-normalized-college-players-have-become-targets-of-aggrieved-bettors/">Annie Ryan | Capital News Service</a></p>
+                    <p class="publication-date">Original story published <time datetime="2026-09-10">Sept. 10, 2026</time></p>
+                    <p class="adaptation">Design and multimedia by Samuel Malede Zewdu</p>
+                </header>
+
+                <figure class="lead-photo wide">
+                    <img src="images/ncaa-tournament-birmingham-2023.jpg" width="4000" height="3000" fetchpriority="high" alt="Maryland and West Virginia basketball players on the court beneath the scoreboard at Legacy Arena, surrounded by tournament spectators.">
+                    <figcaption>Maryland plays West Virginia in the first round of the NCAA men’s basketball tournament at Legacy Arena in Birmingham, Alabama, March 16, 2023. File photo. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:NCAA_Tournament_2023_Birmingham.jpg">AuburnShuffle / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+                </figure>
+
+                <div class="story-body" id="story">
+                    <p class="opening">As legalized sports betting has expanded across the country, so have wagers on individual player performance rather than final scores.</p>
+                    <p>Bets on players, including prop bets and Daily Fantasy Sports wagers, have surged in popularity, especially in college sports, where major events like the National Collegiate Athletic Association men’s and women’s basketball tournaments, widely known as “March Madness,” now present thousands of these opportunities for fans.</p>
+                    <p>Prop bets — such as how many 3-pointers a player will score or which player will score first — also have shifted pressure to individual athletes. Instead of just playing the game, many now take the court or field as targets for aggrieved bettors, as their performances are directly tied to wins and losses.</p>
+                    <p>NCAA President Charlie Baker has referred to harassment that’s linked to sports betting as a “particularly urgent” problem facing college sports. He has urged the U.S. Congress and state legislatures to act by passing laws to protect players.</p>
+                    <p>“I met with about 1,000 college athletes…and this was the number one issue they were talking to me about then. That was three years ago,” Baker told Capital News Service.</p>
+
+                    <section class="story-section" id="player-bets" aria-labelledby="player-heading">
+                        <h2 id="player-heading">Player prop betting</h2>
+                        <p>Chances to gamble on players, not teams, in college sports are not hard to find. During this year’s NCAA men’s basketball tournament, online platforms offered nearly 21,000 opportunities to risk money on individual athletes, according to an analysis conducted by the Shirley Povich Center for Sports Journalism and the Howard Center for Investigative Journalism.</p>
+                        <p>Across the tournament, the average number of these wagers available on each game was more than 300. During the men’s basketball “Final Four,” the semifinal round that determines which teams will play for the national championship, gamblers had nearly a thousand prop bets to choose from, the Povich and Howard analysis found.</p>
+                        <p>Each prop-betting line carries the potential for abuse aimed at a college athlete.</p>
+                        <p>“These are young men and women who are dealing with all kinds of pressures that are unrelated to the sport they’re playing, and it’s kind of preposterous that we’re betting on them to start with,” said Ronald Rychlak, Distinguished Professor of Law at the University of Mississippi School of Law and the university’s Faculty Athletic Representative to the NCAA.</p>
+                        <p>The fact that prop-betting focuses on one player’s performance intensifies the pressure, Rychlak noted, adding, “It’s a very serious issue that students shouldn’t have to put up with.”</p>
+                        <blockquote>
+                            <p>“These are young men and women who are dealing with all kinds of pressures…and it’s kind of preposterous that we’re betting on them to start with.”</p>
+                            <footer>— Ronald Rychlak, Distinguished Professor of Law, University of Mississippi</footer>
+                        </blockquote>
+                        <p>Common prop bets on basketball include so-called “over-under” wagers on an individual player’s points, rebounds and assists. During March Madness, some teams had all five starting players and several reserve players being wagered on including prop bets on whether players not expected to play extensively would score a single point or grab one rebound.</p>
+                        <p>Prop betting dates to 1986 with a bet on whether Chicago Bears defensive lineman William “Refrigerator” Perry would score a touchdown in Super Bowl XX (he did). The wager drew significant attention and is often credited with launching prop betting into the mainstream.</p>
+                        <aside class="bet-explainer" aria-labelledby="bet-heading">
+                            <p class="eyebrow">Understanding the wager</p>
+                            <h3 id="bet-heading">What is the bet about?</h3>
+                            <p class="explainer-intro">Choose a category to see what determines the result.</p>
+                            <div class="bet-buttons" role="group" aria-label="Bet category">
+                                <button type="button" id="team-button" class="bet-button is-active" data-bet="team" aria-pressed="true" aria-controls="bet-answer">Team result</button>
+                                <button type="button" id="player-button" class="bet-button" data-bet="player" aria-pressed="false" aria-controls="bet-answer">Player performance</button>
+                            </div>
+                            <div id="bet-answer" class="bet-answer" aria-live="polite" aria-atomic="true">
+                                <h4 id="bet-answer-heading">The team’s outcome</h4>
+                                <p id="bet-answer-text">A wager on the winner depends on how the team finishes the game. Individual plays contribute to that outcome, but the wager is settled by the team’s result.</p>
+                                <p class="example" id="bet-example">Example: Will the team win the game?</p>
+                            </div>
+                            <noscript><p>A player-performance wager instead depends on one athlete’s statistic, such as whether a player scores more than a set number of points. The team’s win or loss does not decide that wager.</p></noscript>
+                        </aside>
+                    </section>
+                </div>
+
+                <figure class="second-photo medium">
+                    <img src="images/maryland-illinois-warmups-2019.jpg" width="1080" height="1080" loading="lazy" alt="Basketball players warm up on Maryland’s Xfinity Center court as fans in yellow shirts gather in the stands.">
+                    <figcaption>Players warm up before Maryland’s game against Illinois at Xfinity Center in College Park, Dec. 7, 2019. Maryland is among the states that have restricted college player prop betting. File photo. <span class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:UMDXfinityCourtDec2019.jpg">Etzedek24 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+                </figure>
+
+                <div class="story-body">
+                    <section class="story-section" id="harassment" aria-labelledby="harassment-heading">
+                        <h2 id="harassment-heading">Athlete harassment</h2>
+                        <p>Because prop bets place individual athletes at the center of betting outcomes, frustration from bettors can be laser-focused on one person. A missed shot or turnover can carry consequences beyond the court, showing up as direct messages, comments or posts from frustrated bettors.</p>
+                        <div class="abuse-examples">
+                            <p><em>“What’s your Venmo bro? Need my $431 you lost today.”</em></p>
+                            <p><em>“Yo bro how much these apps pay you? I’m genuinely wondering cause you not making it to the league, give up. And if you do you gone be a nobody  karma a bitch”</em></p>
+                            <p><em>“ur ass gambling go-[kill yourself]”</em></p>
+                        </div>
+                        <p>Harassment of college athletes is tied to betting behavior and its interplay with emotion, gambling addiction experts say.</p>
+                        <p>“People are placing bets with high expectations that they will win… When the person does not win, the loss begins a progressive cycle of chasing losses, which intensifies emotional responses,” said Deborah Haskins, a clinical professional counselor with the Maryland Council on Problem Gambling.</p>
+                        <p>Haskins continued: “The constant 24/7 days a week advertising, luring consumers in, offering them bonus credits and other incentives, has created what is becoming a perfect storm of sports athlete harassment.”</p>
+                        <p>Timothy Fong, a Clinical Professor of Psychiatry at UCLA, notes that as legalized sports betting has gained in popularity, other norms have shifted. “It’s not just the expansion of sports betting online. It’s the celebration, the normalization of sports betting by popular media, by sports leagues themselves, by advertising, by social media influencers,” said Fong, who also is the co-director of the Gambling Studies Program at UCLA.</p>
+                    </section>
+
+                    <section class="story-section" id="response" aria-labelledby="response-heading">
+                        <h2 id="response-heading">NCAA and state responses</h2>
+                        <p>For its part, the NCAA has stepped up efforts to monitor and manage negative effects of sports betting on college players.</p>
+                        <p>In March 2024, the NCAA launched a public and athlete awareness campaign called “Draw the Line.” The effort, which includes webinars and video, is aimed in part at encouraging players who’ve been abused by gamblers to report the incidents to coaches and other athletic department officials. The site includes a “sports betting contact form” that allows users to click through as “parent,” “official” and “student athletes,” and to share a concern or “information in detail” related to harassment.</p>
+                        <p>During this year’s March Madness, NCAA outreach included a 30-second animated video that aired during game broadcasts and could be seen on the NCAA’s “Draw the Line” website. The video’s narrator seems to speak directly to players, saying: “When people are betting on you, every pass, every shot…it’s not just the coaches you hear.”</p>
+                        <aside class="campaign-intro">
+                            <p class="eyebrow">NCAA campaign</p>
+                            <h3>NCAA Draw the Line</h3>
+                            <p>The NCAA’s 30-second campaign spot addresses betting-related pressure on college athletes.</p>
+                        </aside>
+                        <figure class="video-figure">
+                            <div class="video-container" id="video-embed">
+                                <!-- Vimeo embed from Fern’s NCAA campaign video. -->
+                                <iframe src="https://player.vimeo.com/video/1176617233?dnt=1&amp;texttrack=en-x-autogen" title="NCAA Draw the Line — campaign video by Fern" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media; web-share" allowfullscreen></iframe>
+                            </div>
+                            <figcaption>Video: <a href="https://www.ncaa.org/news/media-center-ncaa-releases-new-video-in-draw-the-line-campaign/">NCAA’s Draw the Line campaign</a>, March 12, 2026. Animation: <a href="https://www.fern.team/work/ncaa">Fern</a>. English captions available.</figcaption>
+                        </figure>
+                        <details class="media-description">
+                            <summary>Video description</summary>
+                            <p>The animated video describes how bets on athletes’ performances can lead to abusive comments, direct messages and threats.</p>
+                        </details>
+                    </section>
+
+                    <section class="story-section" id="survey" aria-labelledby="survey-heading">
+                        <h2 id="survey-heading">Survey discussion</h2>
+                        <p>NCAA research indicates that many players have had that very experience. In its <a href="https://www.ncaa.org/news/media-center-division-i-student-athletes-express-concerns-about-sports-bettings-impact-on-college-basketball/">March 2026 survey findings</a>, the NCAA reported that 46% of men’s basketball respondents had experienced online, verbal or physical abuse from fans over betting losses. One in three reported being directly blamed for betting losses, while 26% reported verbal or physical abuse. As the NCAA survey is designed, athletes decide what harassment means.</p>
+                        <p>“We just ask whether or not they have been harassed by someone on social media, or have they faced abuse related to someone around sports betting,” Lydia Bell, NCAA managing director of research, told Capital News Service.</p>
+                        <details class="media-description">
+                            <summary>How the survey measures abuse</summary>
+                            <p>The survey asks about direct blame separately from online, verbal or physical abuse. Its basketball findings use different percentages for each experience. <a href="https://ncaaorg.s3.amazonaws.com/research/snap/2026RES_SNAP-FebFullReport.pdf#page=48">See the NCAA’s definitions and results</a>.</p>
+                        </details>
+                        <p>Across all Division I sports, the same survey found betting-related abuse among respondents in both men’s and women’s sports. The chart compares those groups, offering a broader view than the basketball findings above.</p>
+                    </section>
+                </div>
+
+                <figure class="chart-figure medium">
+                    <div class="chart-panel">
+                        <!-- Datawrapper chart and resize handler adapted from its responsive embed code. -->
+                        <iframe title="Betting-related abuse reported by college athletes" id="datawrapper-chart-QpKYK" src="https://datawrapper.dwcdn.net/QpKYK/1/" scrolling="no" height="320" data-external="1"></iframe>
+                        <noscript><img src="images/ncaa-betting-abuse.png" width="1200" height="482" alt="Bar chart showing 13% of respondents in men’s sports and 5% in women’s sports reported betting-related abuse."></noscript>
+                        <figcaption>The two groups differ by 8 percentage points. These results describe survey respondents across sports, rather than basketball players alone.</figcaption>
+                        <p class="media-link"><a href="https://datawrapper.dwcdn.net/QpKYK/1/">Open the chart separately</a> · <a href="images/ncaa-betting-abuse.png">View chart image</a></p>
+                    </div>
+                </figure>
+
+                <div class="story-body">
+                    <details class="survey-details">
+                        <summary>Survey data and method</summary>
+                        <table>
+                            <caption>Respondents reporting any betting-related abuse</caption>
+                            <thead><tr><th scope="col">Sport group</th><th scope="col">Share</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Men’s sports</th><td>13%</td></tr>
+                                <tr><th scope="row">Women’s sports</th><td>5%</td></tr>
+                            </tbody>
+                        </table>
+                        <p>Participation was voluntary. The survey included 7,493 respondents at 154 schools, with an estimated response rate of 13%. The voluntary sample does not establish the rate among all Division I athletes. <a href="https://ncaaorg.s3.amazonaws.com/research/snap/2026RES_SNAP-FebFullReport.pdf#page=51">Read the full report</a> or <a href="data/ncaa-betting-abuse.csv" download>download the chart data</a>.</p>
+                    </details>
+                    <section class="story-section" id="state-policy" aria-labelledby="policy-heading">
+                        <h2 id="policy-heading">State policy and what comes next</h2>
+                        <p class="date-note">State policies as of Sept. 10, 2026</p>
+                        <p>NCAA efforts to strengthen gambling and harassment laws often focus on state legislatures.</p>
+                        <p>Among the 15 states that have banned prop betting — the laws do not address wagers on individual players on DFS — are Maryland, New York and Ohio. More than a dozen states and the District of Columbia have imposed restrictions, such as limiting wagers on in-state teams. West Virginia passed a measure that mandates that bettors who harass student-athletes be banned from sports wagering in the state. In May, Louisiana passed a bill giving authority to the state’s gaming commission to ban gamblers who are suspected of making threats and harassing college athletes.</p>
+                        <p>Lobbying efforts by the NCAA include letters from Baker to state legislatures debating sports betting bills and testimony at hearings in state capitals by NCAA staff. Austin Meo, NCAA assistant director of government relations, appeared before the New Jersey Legislature when bills were being considered in both 2024 and 2025.</p>
+                        <p>“We’ve really tried to get rid of those [player prop bets],” said Clint Hangebrauck, managing director of enterprise risk management at the NCAA.</p>
+                        <blockquote class="closing-quote">
+                            <p>“We feel like they put a direct target on the back of student-athletes.”</p>
+                            <footer>— Clint Hangebrauck, NCAA</footer>
+                        </blockquote>
+                    </section>
+                    <p class="contributor-credit">Cat Murphy, Xavier Board, Franklin Zessis and Isaiah Woodley contributed to this reporting.</p>
+                </div>
+            </article>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <a href="https://cnsmaryland.org/2026/09/10/as-sports-betting-is-normalized-college-players-have-become-targets-of-aggrieved-bettors/">Original story: Capital News Service</a>
+                <div class="footer-links"><a href="https://cnsmaryland.org/sports-betting-and-athlete-harassment/">Related coverage</a><a href="further-reporting.html">Further reporting</a><a href="#home">Back to top</a></div>
+            </div>
+        </footer>
+    </body>
+</html>
